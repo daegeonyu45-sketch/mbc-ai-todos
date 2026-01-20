@@ -1,0 +1,5 @@
+{
+  "name": "스마트 태스크 플로우",
+  "description": "Supabase 실시간 데이터베이스와 Gemini AI를 결합한 지능형 할 일 관리 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
